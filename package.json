@@ -1,9 +1,0 @@
-{
-  "name": "pi_scan-monorepo",
-  "private": true,
-  "workspaces": [
-    "core",
-    "next",
-    "cli"
-  ]
-}
